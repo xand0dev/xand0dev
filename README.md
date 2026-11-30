@@ -5,6 +5,8 @@
 
 <br/>
 
+I'm Oleksandr Riasnyi, a full-stack engineer and product builder in Kyiv, Ukraine, open to full-stack and backend roles. I build APIs in Python with Django, DRF and FastAPI, web apps in React and TypeScript, mobile apps in React Native, and macOS apps in Swift. Most of my code is now written with AI agents (Claude Code, Codex, MCP) under specs, tests and review that I own. I led a team of six at NASA Space Apps 2026. I answer in English, Ukrainian or Russian.
+
 <a href="https://xand0dev.github.io/"><img src="assets/site.svg" width="100%" alt="Portfolio site xand0dev.github.io: every block is a project, every red cube is an agent. 8 projects to scroll through, 316 lessons in the Atlas, 16 certificates. Open the site." /></a>
 
 <p align="center"><sub><a href="https://xand0dev.github.io/"><b>xand0dev.github.io</b></a> · <a href="https://xand0dev.github.io/atlas">Atlas: SDD and human–agent teams</a> · <a href="https://xand0dev.github.io/certificates">Certificates</a></sub></p>
