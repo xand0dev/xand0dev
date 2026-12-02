@@ -597,20 +597,20 @@ def hero(material="brushed"):
 </g>
 <g class="full">
   <circle cx="69" cy="{top + 76}" r="4" fill="{HOT}" filter="url(#glow)" class="breathe"/>
-  {text(84, top + 81, "OPEN TO FULL-STACK &amp; BACKEND ROLES", 12.5, MUTED, "m", 600, ls=2.4)}
-  {text(64, top + 310, "Full-stack engineer &amp; product builder.", 23, BODY)}
-  {text(64, top + 344, "DJANGO · REACT · REACT NATIVE · SWIFT", 12.5, DIM, "m", 600, ls=1.8)}
+  {text(84, top + 81, "OPEN TO PART-TIME REMOTE · FULL-STACK &amp; AI AUTOMATION", 12.5, MUTED, "m", 600, ls=2.4)}
+  {text(64, top + 310, "Python full-stack &amp; AI automation engineer.", 23, BODY)}
+  {text(64, top + 344, "PYTHON · DJANGO · FASTAPI · REACT · TYPESCRIPT", 12.5, DIM, "m", 600, ls=1.8)}
 </g>
 <g class="compact">
   <circle cx="72" cy="{top + 70}" r="9" fill="{HOT}" filter="url(#glow)" class="breathe"/>
-  {text(64, top + 324, "Full-stack engineer", 44, BODY)}
-  {text(64, top + 372, "&amp; product builder.", 44, BODY)}
+  {text(64, top + 324, "Python full-stack", 44, BODY)}
+  {text(64, top + 372, "&amp; AI automation.", 44, BODY)}
 </g>
 <g mask="url(#fade)">{vx}</g>
 {sats}
 </g>
 """
-    return svg(W, H, "Oleksandr Riasnyi — full-stack engineer and product builder", body, narrow=560)
+    return svg(W, H, "Oleksandr Riasnyi — Python full-stack and AI automation engineer", body, narrow=560)
 
 
 # ---------------------------------------------------------------- section label
@@ -1302,15 +1302,15 @@ def main():
             slug="skillforge", name="SkillForge", label=f"AI PRODUCT  ·  PRIVATE  ·  {commits('skillforge')}",
             tag="PRIVATE", short="AI career copilot",
             desc=["AI career copilot. A CV goes in, an", "LLM scores it on six dimensions and", "matches it to real vacancies."],
-            role="architecture · Django API · AI pipeline",
-            stack=["Django", "pgvector", "Celery", "Groq", "React", "Expo"],
+            role="full-stack · API contract · AI pipeline",
+            stack=["Django → Go", "PostgreSQL", "React", "OpenAPI", "LLM"],
             glyph=glyph_radar(486, 140, 64),
         ),
         dict(
-            slug="fitgym", name="FITGYM", label=f"MULTI-TENANT SAAS  ·  DEMO ↗  ·  {commits('fitgym')}",
-            tag="DEMO ↗", short="CRM for fitness clubs",
+            slug="fitgym", name="FITGYM", label=f"MULTI-TENANT SAAS  ·  STOPPED  ·  {commits('fitgym')}",
+            tag="STOPPED", short="CRM for fitness clubs",
             desc=["CRM for fitness clubs: a tenant per", "club, memberships, schedule,", "QR check-in and a member app."],
-            role="co-founder · backend · admin · mobile",
+            role="co-founder · full-stack · admin · mobile",
             stack=["Django", "PostgreSQL", "React", "React Native", "Docker"],
             glyph=glyph_qr(430, 84),
         ),
@@ -1332,21 +1332,21 @@ def main():
         ),
     ]
     oss = [
+        dict(slug="django-saas-toolkit", name="django-saas-toolkit", desc="Review, memory and commits for Django SaaS.",
+             meta="CLAUDE PLUGIN", glyph=g_commands(500, 72)),
+        dict(slug="zerotokens", name="zerotokens", desc="Turns repeated LLM work into zero-token CI.",
+             meta="CLAUDE SKILL · PYTHON", glyph=g_counter(500, 66)),
+        dict(slug="ai-pool", name="AI Pool Starter", desc="One tool, the whole model pool.",
+             meta="WORKSHOP · KAI 2026", glyph=g_pool(500, 70)),
+        dict(slug="ascii-render", name="ASCII Render", desc="Any video into living ASCII art, in the browser.",
+             meta="TYPESCRIPT · MCP TOOL · MP4 / GIF", glyph=g_ascii(500, 70)),
+        dict(slug="traceflow", name="TraceFlow", desc="Architecture and live traffic, inside VS Code.",
+             meta="EXPERIMENT · VS CODE" + (f' · {pf["traceflow_downloads"]} DOWNLOADS' if pf.get("traceflow_downloads") else ""),
+             glyph=g_flow(500, 70)),
         dict(slug="voidbar", name="VoidBar", desc="Your MacBook notch, finally useful.",
              meta=" · ".join(x for x in ("SWIFT 6", "MACOS", f'★ {vb["stargazerCount"]}', vb_release) if x), glyph=g_notch(492, 72)),
         dict(slug="eden", name="EDEN//0", desc="Artificial life you can play in the browser.",
              meta="TYPESCRIPT · SPIKING NEURAL NETS", glyph=g_life(498, 72)),
-        dict(slug="traceflow", name="TraceFlow", desc="Architecture and live traffic, inside VS Code.",
-             meta="VS CODE MARKETPLACE" + (f' · {pf["traceflow_downloads"]} DOWNLOADS' if pf.get("traceflow_downloads") else ""),
-             glyph=g_flow(500, 70)),
-        dict(slug="zerotokens", name="zerotokens", desc="Turns repeated LLM work into zero-token CI.",
-             meta="CLAUDE SKILL · PYTHON", glyph=g_counter(500, 66)),
-        dict(slug="django-saas-toolkit", name="django-saas-toolkit", desc="Review, memory and commits for Django SaaS.",
-             meta="CLAUDE PLUGIN", glyph=g_commands(500, 72)),
-        dict(slug="ascii-render", name="ASCII Render", desc="Any video into living ASCII art, in the browser.",
-             meta="TYPESCRIPT · MCP TOOL · MP4 / GIF", glyph=g_ascii(500, 70)),
-        dict(slug="ai-pool", name="AI Pool Starter", desc="One tool, the whole model pool.",
-             meta="WORKSHOP · KAI 2026", glyph=g_pool(500, 70)),
     ]
 
     OUT.mkdir(exist_ok=True)

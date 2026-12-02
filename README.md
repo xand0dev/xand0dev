@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Oleksandr Riasnyi — full-stack engineer and product builder. Django, React, React Native, Swift." />
+  <img src="assets/hero.svg" width="100%" alt="Oleksandr Riasnyi — Python full-stack and AI automation engineer. Python, Django, FastAPI, React, TypeScript. Open to part-time remote." />
 </picture>
 
 <br/>
 
-I'm Oleksandr Riasnyi, a full-stack engineer and product builder in Kyiv, Ukraine, open to full-stack and backend roles. I build APIs in Python with Django, DRF and FastAPI, web apps in React and TypeScript, mobile apps in React Native, and macOS apps in Swift. Most of my code is now written with AI agents (Claude Code, Codex, MCP) under specs, tests and review that I own. I led a team of six at NASA Space Apps 2026. I answer in English, Ukrainian or Russian.
+I'm Oleksandr Riasnyi, a Python full-stack engineer in Kyiv, Ukraine, open to **part-time remote** full-stack and AI automation roles. I build Django / FastAPI backends with React / TypeScript frontends, and take them from an empty repository to a deployed release: data model, API contract, security, tests, Docker and AWS. I use AI agents (Claude Code, Codex, MCP) every day, under specs, tests and code review that I own. I was team lead at NASA Space Apps 2026 (team of 6) and at the 12th CASSINI Hackathon (team of 5). I answer in English, Ukrainian or Russian.
 
 <a href="https://xand0dev.github.io/"><img src="assets/site.svg" width="100%" alt="Portfolio site xand0dev.github.io: every block is a project, every red cube is an agent. 8 projects to scroll through, 316 lessons in the Atlas, 16 certificates. Open the site." /></a>
 
@@ -17,11 +17,13 @@ I'm Oleksandr Riasnyi, a full-stack engineer and product builder in Kyiv, Ukrain
 
 <p align="center"><sub><a href="https://xand0dev.github.io/mars404/">Live demo</a> · <a href="https://github.com/xand0dev/mars404">Source</a> · <a href="https://www.spaceappschallenge.org/2026/find-a-team/mars404/?tab=project">Space Apps project</a></sub></p>
 
+<p align="center"><sub>Also: <b>AMBER Sky</b> — wind at every altitude and a GO / NO-GO verdict for drones over Ukraine. 12th CASSINI Hackathon, architect and team lead of 5. <a href="https://xand0dev.github.io/amber404-sky/">Live demo</a> · <a href="https://github.com/xand0dev/amber404-sky">Source</a></sub></p>
+
 <img src="assets/label-work.svg" width="100%" alt="Selected work" />
 
 <p align="center">
-  <a href="mailto:oleksandr.riasnyi.dev@gmail.com?subject=SkillForge%20demo"><img src="assets/card-skillforge.svg" width="49%" alt="SkillForge — AI career copilot: a local LLM scores a CV on six dimensions and matches it to real vacancies. Private." /></a>
-  <a href="https://github.com/xand0dev/FITGYM-demo"><img src="assets/card-fitgym.svg" width="49%" alt="FITGYM — multi-tenant CRM for fitness clubs with QR check-in and a member app. Demo available." /></a>
+  <a href="mailto:oleksandr.riasnyi.dev@gmail.com?subject=SkillForge%20demo"><img src="assets/card-skillforge.svg" width="49%" alt="SkillForge — AI career copilot: an LLM scores a CV on six dimensions and matches it to real vacancies. Full-stack: OpenAPI contract, Django then Go API, React web. Private." /></a>
+  <a href="https://xand0dev.github.io/"><img src="assets/card-fitgym.svg" width="49%" alt="FITGYM — multi-tenant booking and CRM for fitness clubs: Django API, React admin, React Native member app. Co-founder, full-stack. Stopped before launch." /></a>
   <a href="mailto:oleksandr.riasnyi.dev@gmail.com?subject=LeadForge%20demo"><img src="assets/card-leadforge.svg" width="49%" alt="LeadForge — evidence-first lead research for local businesses on open map data. Private." /></a>
   <a href="mailto:oleksandr.riasnyi.dev@gmail.com?subject=CogniTrace%20demo"><img src="assets/card-cognitrace.svg" width="49%" alt="CogniTrace — self-hosted analyst board with an evidence graph and live runs. Private." /></a>
 </p>
@@ -29,13 +31,13 @@ I'm Oleksandr Riasnyi, a full-stack engineer and product builder in Kyiv, Ukrain
 <img src="assets/label-oss.svg" width="100%" alt="Open source" />
 
 <p align="center">
+  <a href="https://github.com/xand0dev/django-saas-toolkit"><img src="assets/oss-django-saas-toolkit.svg" width="49%" alt="django-saas-toolkit — review, memory and commits for Django SaaS." /></a>
+  <a href="https://github.com/xand0dev/zerotokens-skill"><img src="assets/oss-zerotokens.svg" width="49%" alt="zerotokens — turns repeated LLM work into zero-token CI." /></a>
+  <a href="https://github.com/xand0dev/ai-pool-starter"><img src="assets/oss-ai-pool.svg" width="49%" alt="AI Pool Starter — one tool, the whole model pool. Workshop, KAI 2026." /></a>
+  <a href="https://github.com/xand0dev/ascii-render"><img src="assets/oss-ascii-render.svg" width="49%" alt="ASCII Render — any video into living ASCII art, in the browser. TypeScript, MCP tool." /></a>
+  <a href="https://github.com/xand0dev/TraceFlow"><img src="assets/oss-traceflow.svg" width="49%" alt="TraceFlow — experimental: architecture and live traffic, inside VS Code." /></a>
   <a href="https://github.com/xand0dev/VoidBar"><img src="assets/oss-voidbar.svg" width="49%" alt="VoidBar — your MacBook notch, finally useful. Swift 6, macOS." /></a>
   <a href="https://github.com/xand0dev/eden-zero"><img src="assets/oss-eden.svg" width="49%" alt="EDEN//0 — artificial life you can play in the browser." /></a>
-  <a href="https://github.com/xand0dev/TraceFlow"><img src="assets/oss-traceflow.svg" width="49%" alt="TraceFlow — architecture and live traffic, inside VS Code." /></a>
-  <a href="https://github.com/xand0dev/zerotokens-skill"><img src="assets/oss-zerotokens.svg" width="49%" alt="zerotokens — turns repeated LLM work into zero-token CI." /></a>
-  <a href="https://github.com/xand0dev/django-saas-toolkit"><img src="assets/oss-django-saas-toolkit.svg" width="49%" alt="django-saas-toolkit — review, memory and commits for Django SaaS." /></a>
-  <a href="https://github.com/xand0dev/ascii-render"><img src="assets/oss-ascii-render.svg" width="49%" alt="ASCII Render — any video into living ASCII art, in the browser. TypeScript, MCP tool." /></a>
-  <a href="https://github.com/xand0dev/ai-pool-starter"><img src="assets/oss-ai-pool.svg" width="49%" alt="AI Pool Starter — one tool, the whole model pool. Workshop, KAI 2026." /></a>
 </p>
 
 <img src="assets/label-stack.svg" width="100%" alt="Stack" />
