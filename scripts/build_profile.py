@@ -1336,8 +1336,6 @@ def main():
              meta="CLAUDE PLUGIN", glyph=g_commands(500, 72)),
         dict(slug="zerotokens", name="zerotokens", desc="Turns repeated LLM work into zero-token CI.",
              meta="CLAUDE SKILL · PYTHON", glyph=g_counter(500, 66)),
-        dict(slug="ai-pool", name="AI Pool Starter", desc="One tool, the whole model pool.",
-             meta="WORKSHOP · KAI 2026", glyph=g_pool(500, 70)),
         dict(slug="ascii-render", name="ASCII Render", desc="Any video into living ASCII art, in the browser.",
              meta="TYPESCRIPT · MCP TOOL · MP4 / GIF", glyph=g_ascii(500, 70)),
         dict(slug="traceflow", name="TraceFlow", desc="Architecture and live traffic, inside VS Code.",

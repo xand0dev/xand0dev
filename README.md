@@ -33,7 +33,6 @@ I'm Oleksandr Riasnyi, a Python full-stack engineer in Kyiv, Ukraine, open to **
 <p align="center">
   <a href="https://github.com/xand0dev/django-saas-toolkit"><img src="assets/oss-django-saas-toolkit.svg" width="49%" alt="django-saas-toolkit — review, memory and commits for Django SaaS." /></a>
   <a href="https://github.com/xand0dev/zerotokens-skill"><img src="assets/oss-zerotokens.svg" width="49%" alt="zerotokens — turns repeated LLM work into zero-token CI." /></a>
-  <a href="https://github.com/xand0dev/ai-pool-starter"><img src="assets/oss-ai-pool.svg" width="49%" alt="AI Pool Starter — one tool, the whole model pool. Workshop, KAI 2026." /></a>
   <a href="https://github.com/xand0dev/ascii-render"><img src="assets/oss-ascii-render.svg" width="49%" alt="ASCII Render — any video into living ASCII art, in the browser. TypeScript, MCP tool." /></a>
   <a href="https://github.com/xand0dev/TraceFlow"><img src="assets/oss-traceflow.svg" width="49%" alt="TraceFlow — experimental: architecture and live traffic, inside VS Code." /></a>
   <a href="https://github.com/xand0dev/VoidBar"><img src="assets/oss-voidbar.svg" width="49%" alt="VoidBar — your MacBook notch, finally useful. Swift 6, macOS." /></a>
