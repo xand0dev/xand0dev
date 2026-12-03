@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Oleksandr Riasnyi — Python full-stack and AI automation engineer. Python, Django, FastAPI, React, TypeScript. Open to part-time remote." />
+  <img src="assets/hero.svg" width="100%" alt="Oleksandr Riasnyi — Python full-stack and AI automation engineer. Python, Django, FastAPI, React, TypeScript.. Open to remote work." />
 </picture>
 
 <br/>
 
-I'm Oleksandr Riasnyi, a Python full-stack engineer in Kyiv, Ukraine, open to **part-time remote** full-stack and AI automation roles. I build Django / FastAPI backends with React / TypeScript frontends, and take them from an empty repository to a deployed release: data model, API contract, security, tests, Docker and AWS. I use AI agents (Claude Code, Codex, MCP) every day, under specs, tests and code review that I own. I was team lead at NASA Space Apps 2026 (team of 6) and at the 12th CASSINI Hackathon (team of 5). I answer in English, Ukrainian or Russian.
+I'm Oleksandr Riasnyi, a Python full-stack engineer in Kyiv, Ukraine, open to **remote** full-stack and AI automation roles (full-time or part-time). I build Django / FastAPI backends with React / TypeScript frontends, and take them from an empty repository to a deployed release: data model, API contract, security, tests, Docker and AWS. I use AI agents (Claude Code, Codex, MCP) every day, under specs, tests and code review that I own. I was team lead at NASA Space Apps 2026 (team of 6) and at the 12th CASSINI Hackathon (team of 5). I answer in English, Ukrainian or Russian.
 
 <a href="https://xand0dev.github.io/"><img src="assets/site.svg" width="100%" alt="Portfolio site xand0dev.github.io: every block is a project, every red cube is an agent. 8 projects to scroll through, 316 lessons in the Atlas, 16 certificates. Open the site." /></a>
 

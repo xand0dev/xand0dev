@@ -597,7 +597,7 @@ def hero(material="brushed"):
 </g>
 <g class="full">
   <circle cx="69" cy="{top + 76}" r="4" fill="{HOT}" filter="url(#glow)" class="breathe"/>
-  {text(84, top + 81, "OPEN TO PART-TIME REMOTE · FULL-STACK &amp; AI AUTOMATION", 12.5, MUTED, "m", 600, ls=2.4)}
+  {text(84, top + 81, "OPEN TO REMOTE · FULL-STACK &amp; AI AUTOMATION ROLES", 12.5, MUTED, "m", 600, ls=2.4)}
   {text(64, top + 310, "Python full-stack &amp; AI automation engineer.", 23, BODY)}
   {text(64, top + 344, "PYTHON · DJANGO · FASTAPI · REACT · TYPESCRIPT", 12.5, DIM, "m", 600, ls=1.8)}
 </g>
