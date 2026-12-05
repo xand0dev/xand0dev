@@ -90,7 +90,6 @@ PRIVATE_REPOS = {
     "fitgym": ["FITGYM-backend", "FITGYM-frontend", "FITGYM-mobile", "FITGYM-packages"],
     "skillforge": ["skillforge"],
     "leadforge": ["leadforge"],
-    "cognitrace": ["CogniTrace"],
 }
 
 
