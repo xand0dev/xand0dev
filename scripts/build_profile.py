@@ -1320,13 +1320,8 @@ def main():
              meta="CLAUDE SKILL · PYTHON", glyph=g_counter(500, 66)),
         dict(slug="ascii-render", name="ASCII Render", desc="Any video into living ASCII art, in the browser.",
              meta="TYPESCRIPT · MCP TOOL · MP4 / GIF", glyph=g_ascii(500, 70)),
-        dict(slug="traceflow", name="TraceFlow", desc="Architecture and live traffic, inside VS Code.",
-             meta="EXPERIMENT · VS CODE" + (f' · {pf["traceflow_downloads"]} DOWNLOADS' if pf.get("traceflow_downloads") else ""),
-             glyph=g_flow(500, 70)),
         dict(slug="voidbar", name="VoidBar", desc="Your MacBook notch, finally useful.",
              meta=" · ".join(x for x in ("SWIFT 6", "MACOS", f'★ {vb["stargazerCount"]}', vb_release) if x), glyph=g_notch(492, 72)),
-        dict(slug="eden", name="EDEN//0", desc="Artificial life you can play in the browser.",
-             meta="TYPESCRIPT · SPIKING NEURAL NETS", glyph=g_life(498, 72)),
     ]
 
     OUT.mkdir(exist_ok=True)
