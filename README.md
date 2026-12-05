@@ -25,7 +25,6 @@ I'm Oleksandr Riasnyi, a Python full-stack engineer in Kyiv, Ukraine, open to **
   <a href="mailto:oleksandr.riasnyi.dev@gmail.com?subject=SkillForge%20demo"><img src="assets/card-skillforge.svg" width="49%" alt="SkillForge — AI career copilot: an LLM scores a CV on six dimensions and matches it to real vacancies. Full-stack: OpenAPI contract, Django then Go API, React web. Private." /></a>
   <a href="https://xand0dev.github.io/"><img src="assets/card-fitgym.svg" width="49%" alt="FITGYM — multi-tenant booking and CRM for fitness clubs: Django API, React admin, React Native member app. Co-founder, full-stack. Stopped before launch." /></a>
   <a href="mailto:oleksandr.riasnyi.dev@gmail.com?subject=LeadForge%20demo"><img src="assets/card-leadforge.svg" width="49%" alt="LeadForge — evidence-first lead research for local businesses on open map data. Private." /></a>
-  <a href="mailto:oleksandr.riasnyi.dev@gmail.com?subject=CogniTrace%20demo"><img src="assets/card-cognitrace.svg" width="49%" alt="CogniTrace — self-hosted analyst board with an evidence graph and live runs. Private." /></a>
 </p>
 
 <img src="assets/label-oss.svg" width="100%" alt="Open source" />

@@ -1322,14 +1322,6 @@ def main():
             stack=["Python", "TypeScript", "Overture Maps", "Cloudflare D1"],
             glyph=glyph_funnel(430, 82),
         ),
-        dict(
-            slug="cognitrace", name="CogniTrace", label=f"ANALYST BOARD  ·  PRIVATE  ·  {commits('cognitrace')}",
-            tag="PRIVATE", short="Evidence graph board",
-            desc=["Self-hosted analyst board: entities,", "evidence-backed claims and live", "runs on a graph canvas."],
-            role="author · FastAPI · realtime · graph UI",
-            stack=["FastAPI", "Redis Streams", "React Flow", "WebSocket"],
-            glyph=glyph_graph(488, 142),
-        ),
     ]
     oss = [
         dict(slug="django-saas-toolkit", name="django-saas-toolkit", desc="Review, memory and commits for Django SaaS.",
