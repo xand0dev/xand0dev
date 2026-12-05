@@ -89,7 +89,6 @@ STATS = Path(__file__).resolve().parent / "stats.json"
 PRIVATE_REPOS = {
     "fitgym": ["FITGYM-backend", "FITGYM-frontend", "FITGYM-mobile", "FITGYM-packages"],
     "skillforge": ["skillforge"],
-    "leadforge": ["leadforge"],
 }
 
 
@@ -1312,14 +1311,6 @@ def main():
             role="co-founder · full-stack · admin · mobile",
             stack=["Django", "PostgreSQL", "React", "React Native", "Docker"],
             glyph=glyph_qr(430, 84),
-        ),
-        dict(
-            slug="leadforge", name="LeadForge", label=f"LEAD RESEARCH  ·  PRIVATE  ·  {commits('leadforge')}",
-            tag="PRIVATE", short="Lead research CRM",
-            desc=["Evidence-first lead research for", "local businesses on open map data.", "No scraping, no paid API keys."],
-            role="author · collector · scoring · CRM",
-            stack=["Python", "TypeScript", "Overture Maps", "Cloudflare D1"],
-            glyph=glyph_funnel(430, 82),
         ),
     ]
     oss = [
