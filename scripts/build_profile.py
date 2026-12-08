@@ -926,7 +926,7 @@ def mission_card():
   {text(40, 230, "It counts oxygen, energy and time out and back, marks the", 17, BODY)}
   {text(40, 256, "point of no return, says GO / NO-GO with a one-tap fix,", 17, BODY)}
   {text(40, 282, "and plans radio beacons because Mars has no GPS.", 17, BODY)}
-  {text(40, 330, "team lead of 6 · 3D terrain · integration", 13.5, "#B5BAC1", "m", 500)}
+  {text(40, 330, 'team lead of 6 · <tspan fill="' + HOT + '">7th place in Kyiv · global judging</tspan>', 13.5, "#B5BAC1", "m", 500)}
   {text(40, 356, escape("React 19  ·  Three.js  ·  Python + GDAL  ·  770 tests"), 12.5, DIM, "m", 500, extra='xml:space="preserve"')}
   {g_terrain(560, 40, 420, 320)}
   {g_clock(1088, 196)}

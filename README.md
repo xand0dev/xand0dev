@@ -13,9 +13,9 @@ I'm Oleksandr Riasnyi, a Python full-stack engineer in Kyiv, Ukraine, open to **
 
 <img src="assets/label-hackathon.svg" width="100%" alt="Latest · Hackathon" />
 
-<a href="https://xand0dev.github.io/mars404/"><img src="assets/mars404.svg" width="100%" alt="MARS//404 — know when to turn back. NASA Space Apps 2026, Martian Map challenge, 48 hours, team lead of 6. A Marswalk planner on real NASA terrain (HiRISE 1 m): oxygen, energy and time out and back, the point of no return, GO / NO-GO with a one-tap fix, and radio beacons because Mars has no GPS. Live demo." /></a>
+<a href="https://xand0dev.github.io/mars404/"><img src="assets/mars404.svg" width="100%" alt="MARS//404 — know when to turn back. NASA Space Apps 2026, Martian Map challenge, 48 hours, team lead of 6, 7th place at the Kyiv local event and advanced to global judging. A Marswalk planner on real NASA terrain (HiRISE 1 m): oxygen, energy and time out and back, the point of no return, GO / NO-GO with a one-tap fix, and radio beacons because Mars has no GPS. Live demo." /></a>
 
-<p align="center"><sub><a href="https://xand0dev.github.io/mars404/">Live demo</a> · <a href="https://github.com/xand0dev/mars404">Source</a> · <a href="https://www.spaceappschallenge.org/2026/find-a-team/mars404/?tab=project">Space Apps project</a></sub></p>
+<p align="center"><sub><b>7th place in Kyiv · advanced to global judging</b> · <a href="https://xand0dev.github.io/mars404/">Live demo</a> · <a href="https://github.com/xand0dev/mars404">Source</a> · <a href="https://www.spaceappschallenge.org/2026/find-a-team/mars404/?tab=project">Space Apps project</a></sub></p>
 
 <p align="center"><sub>Also: <b>AMBER Sky</b> — wind at every altitude and a GO / NO-GO verdict for drones over Ukraine. 12th CASSINI Hackathon, architect and team lead of 5. <a href="https://xand0dev.github.io/amber404-sky/">Live demo</a> · <a href="https://github.com/xand0dev/amber404-sky">Source</a></sub></p>
 
