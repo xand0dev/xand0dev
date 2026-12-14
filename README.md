@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Oleksandr Riasnyi — Python full-stack and AI automation engineer. Python, Django, FastAPI, React, TypeScript.. Open to remote work." />
+  <img src="assets/hero.svg" width="100%" alt="Oleksandr Riasnyi — full-stack and AI-native developer. React, TypeScript, Node.js, Python, Django. Open to remote or Kyiv office roles." />
 </picture>
 
 <br/>
 
-I'm Oleksandr Riasnyi, a Python full-stack engineer in Kyiv, Ukraine, open to **remote** full-stack and AI automation roles (full-time or part-time). I build Django / FastAPI backends with React / TypeScript frontends, and take them from an empty repository to a deployed release: data model, API contract, security, tests, Docker and AWS. I use AI agents (Claude Code, Codex, MCP) every day, under specs, tests and code review that I own. I was team lead at NASA Space Apps 2026 (team of 6) and at the 12th CASSINI Hackathon (team of 5). I answer in English, Ukrainian or Russian.
+I'm Oleksandr Riasnyi, a full-stack and AI-native developer from Ukraine, open to **remote** roles or an office in **Kyiv** (ready to relocate). I build React / TypeScript frontends with Node.js or Python / Django backends, and take them from an empty repository to a deployed release: data model, API contract, security, tests, Docker and AWS. I work with AI agents (Claude Code, Codex, MCP) every day, under specs, tests and code review that I own. I was team lead at NASA Space Apps 2026 (team of 6) and at the 12th CASSINI Hackathon (team of 5).
 
 <a href="https://xand0dev.github.io/"><img src="assets/site.svg" width="100%" alt="Portfolio site xand0dev.github.io: every block is a project, every red cube is an agent. 8 projects to scroll through, 316 lessons in the Atlas, 16 certificates. Open the site." /></a>
 
@@ -29,15 +29,13 @@ I'm Oleksandr Riasnyi, a Python full-stack engineer in Kyiv, Ukraine, open to **
 <img src="assets/label-oss.svg" width="100%" alt="Open source" />
 
 <p align="center">
-  <a href="https://github.com/xand0dev/django-saas-toolkit"><img src="assets/oss-django-saas-toolkit.svg" width="49%" alt="django-saas-toolkit — review, memory and commits for Django SaaS." /></a>
-  <a href="https://github.com/xand0dev/zerotokens-skill"><img src="assets/oss-zerotokens.svg" width="49%" alt="zerotokens — turns repeated LLM work into zero-token CI." /></a>
   <a href="https://github.com/xand0dev/ascii-render"><img src="assets/oss-ascii-render.svg" width="49%" alt="ASCII Render — any video into living ASCII art, in the browser. TypeScript, MCP tool." /></a>
   <a href="https://github.com/xand0dev/VoidBar"><img src="assets/oss-voidbar.svg" width="49%" alt="VoidBar — your MacBook notch, finally useful. Swift 6, macOS." /></a>
 </p>
 
 <img src="assets/label-stack.svg" width="100%" alt="Stack" />
 
-<img src="assets/stack.svg" width="100%" alt="Stack by layer. API: Python, Django 5.2, DRF, FastAPI, Celery, arq. Web: TypeScript, React 19, Vite, TanStack Query, React Flow, PixiJS. App: React Native, Expo, Swift 6, SwiftUI and AppKit for macOS. AI: Groq, Ollama, Claude Code, MCP. Data: PostgreSQL 16 with pgvector, Redis, Cloudflare D1. Ops: Docker Compose, AWS EC2, S3, CloudFront, CloudWatch, Caddy, GitHub Actions, pytest. Practice: contract-first OpenAPI, ADRs, evals with LLM-as-judge." />
+<img src="assets/stack.svg" width="100%" alt="Stack by layer. API: Python, Django 5.2, DRF, Go, Celery, arq. Web: TypeScript, React 19, Vite, TanStack Query, Tailwind CSS, React Flow, PixiJS. App: React Native, Expo, Swift 6, SwiftUI and AppKit for macOS. AI: Groq, Ollama, Claude Code, MCP. Data: PostgreSQL 16 with pgvector, Redis, Cloudflare D1. Ops: Docker Compose, AWS EC2, S3, CloudFront, CloudWatch, Caddy, GitHub Actions, pytest. Practice: contract-first OpenAPI, ADRs, evals with LLM-as-judge." />
 
 <img src="assets/label-activity.svg" width="100%" alt="Activity" />
 

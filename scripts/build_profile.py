@@ -595,20 +595,20 @@ def hero(material="brushed"):
 </g>
 <g class="full">
   <circle cx="69" cy="{top + 76}" r="4" fill="{HOT}" filter="url(#glow)" class="breathe"/>
-  {text(84, top + 81, "OPEN TO REMOTE · FULL-STACK &amp; AI AUTOMATION ROLES", 12.5, MUTED, "m", 600, ls=2.4)}
-  {text(64, top + 310, "Python full-stack &amp; AI automation engineer.", 23, BODY)}
-  {text(64, top + 344, "PYTHON · DJANGO · FASTAPI · REACT · TYPESCRIPT", 12.5, DIM, "m", 600, ls=1.8)}
+  {text(84, top + 81, "REMOTE OR KYIV · FULL-STACK &amp; AI-NATIVE ROLES", 12.5, MUTED, "m", 600, ls=2.4)}
+  {text(64, top + 310, "Full-stack &amp; AI-native developer.", 23, BODY)}
+  {text(64, top + 344, "REACT · TYPESCRIPT · NODE.JS · PYTHON · DJANGO", 12.5, DIM, "m", 600, ls=1.8)}
 </g>
 <g class="compact">
   <circle cx="72" cy="{top + 70}" r="9" fill="{HOT}" filter="url(#glow)" class="breathe"/>
-  {text(64, top + 324, "Python full-stack", 44, BODY)}
-  {text(64, top + 372, "&amp; AI automation.", 44, BODY)}
+  {text(64, top + 324, "Full-stack", 44, BODY)}
+  {text(64, top + 372, "&amp; AI-native.", 44, BODY)}
 </g>
 <g mask="url(#fade)">{vx}</g>
 {sats}
 </g>
 """
-    return svg(W, H, "Oleksandr Riasnyi — Python full-stack and AI automation engineer", body, narrow=560)
+    return svg(W, H, "Oleksandr Riasnyi — full-stack and AI-native developer", body, narrow=560)
 
 
 # ---------------------------------------------------------------- section label
@@ -961,12 +961,12 @@ ICONS = json.loads((Path(__file__).resolve().parent / "stack_icons.json").read_t
 # the same six layers the hero's satellites carry; (icon slug or badge text, name, version)
 STACK = [
     ("API", "backend", [
-        ("python", "Python", ""), ("django", "Django", "5.2"), ("django", "DRF", ""), ("fastapi", "FastAPI", ""),
+        ("python", "Python", ""), ("django", "Django", "5.2"), ("django", "DRF", ""), ("@GO", "Go", ""),
         ("celery", "Celery", "5.5"), ("@ARQ", "arq", ""), ("jsonwebtokens", "simplejwt", ""),
     ]),
     ("WEB", "frontend", [
         ("typescript", "TypeScript", ""), ("react", "React", "19"), ("vite", "Vite", ""), ("reactquery", "TanStack Query", ""),
-        ("reactrouter", "React Router", ""), ("@RF", "React Flow", ""), ("@PX", "PixiJS", ""),
+        ("tailwindcss", "Tailwind CSS", ""), ("@RF", "React Flow", ""), ("@PX", "PixiJS", ""),
     ]),
     ("APP", "mobile · macOS", [
         ("react", "React Native", "0.86"), ("expo", "Expo", "57"), ("expo", "Expo Router", ""), ("@ZS", "zustand", ""),
@@ -1314,10 +1314,6 @@ def main():
         ),
     ]
     oss = [
-        dict(slug="django-saas-toolkit", name="django-saas-toolkit", desc="Review, memory and commits for Django SaaS.",
-             meta="CLAUDE PLUGIN", glyph=g_commands(500, 72)),
-        dict(slug="zerotokens", name="zerotokens", desc="Turns repeated LLM work into zero-token CI.",
-             meta="CLAUDE SKILL · PYTHON", glyph=g_counter(500, 66)),
         dict(slug="ascii-render", name="ASCII Render", desc="Any video into living ASCII art, in the browser.",
              meta="TYPESCRIPT · MCP TOOL · MP4 / GIF", glyph=g_ascii(500, 70)),
         dict(slug="voidbar", name="VoidBar", desc="Your MacBook notch, finally useful.",
